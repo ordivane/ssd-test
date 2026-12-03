@@ -1,0 +1,7 @@
+*.gguf
+*.bin
+*.mp3
+*.zip
+data/.sampler.pid
+__pycache__/
+.DS_Store
